@@ -1,2 +1,2 @@
 # odoo_dev
-Fit tutorials
+Git tutorials
